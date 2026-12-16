@@ -32,7 +32,6 @@ const games = [
     id: "galaxy-game-2",
     name: "Dead Wave",
     genre: "تاپ داون شوتر روگلایک",
-    [cite: 10, 18]
     shortDescription: "آیکون اختصاصی این بازی در کهکشان و بخش «بازی‌های ما» قرار گرفته است؛ نام و توضیحات کامل پس از اعلام شما ثبت می‌شود.",
     fullDescription: "این بازی با آیکون ارسالی در ساختار مرکزی games تعریف شده است. لینک مستقیم دریافت/نصب هنوز ثبت نشده است.",
     icon: "assets/game-unnamed-icon.png",
